@@ -1,0 +1,19 @@
+# Gradle & Android build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+app/.cxx/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Upstream llama.cpp (cloned in CI or locally via git clone)
+app/src/main/cpp/llama.cpp/
